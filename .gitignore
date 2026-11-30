@@ -1,0 +1,25 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Generated files
+*.log
+# Trained machine learning models
+*.pkl
+
+# Datasets
+dataset/
